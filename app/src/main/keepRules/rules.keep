@@ -1,0 +1,19 @@
+# Add project specific R8 rules here.
+# AGP will combine all keep rule files in src/main/keepRules to pass to R8
+#
+# For more details, see
+#   https://d.android.com/r/tools/r8/keep-rules
+
+# Keep Gson @SerializedName DTO models and fields across features
+-keepattributes Signature, *Annotation*
+-keepclassmembers class com.route.ecommercec20.features.**.data.models.** {
+    @com.google.gson.annotations.SerializedName <fields>;
+}
+-keep class com.route.ecommercec20.features.**.data.models.** { *; }
+
+# Keep kotlinx.serialization @Serializable navigation routes
+-keep @kotlinx.serialization.Serializable class com.route.ecommercec20.core.routes.** { *; }
+-keepclassmembers @kotlinx.serialization.Serializable class com.route.ecommercec20.core.routes.** {
+    static ** Companion;
+    kotlinx.serialization.KSerializer serializer(...);
+}

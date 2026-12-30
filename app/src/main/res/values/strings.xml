@@ -1,0 +1,103 @@
+<resources>
+    <string name="app_name">EcommerceC20</string>
+
+    <!-- Home Shell & Search -->
+    <string name="home_search_placeholder">what do you search for?</string>
+    <string name="home_search_active_query">Filtering by: %1$s</string>
+    <string name="home_cart_coming_soon">Shopping cart is coming soon</string>
+    <string name="home_search_submitted">Searching for \"%1$s\"</string>
+
+    <!-- Bottom Navigation Tabs -->
+    <string name="tab_home">Home</string>
+    <string name="tab_categories">Categories</string>
+    <string name="tab_wishlist">Wishlist</string>
+    <string name="tab_profile">Profile</string>
+
+    <!-- Tab Template Subtitles -->
+    <string name="tab_home_placeholder_subtitle">Featured offers, categories, and top products will appear here.</string>
+    <string name="tab_categories_placeholder_subtitle">Browse all categories and subcategories here.</string>
+    <string name="tab_wishlist_placeholder_subtitle">Your saved favorite products will appear here.</string>
+    <string name="tab_profile_placeholder_subtitle">Manage your account, addresses, and orders here.</string>
+
+    <!-- Home Sections -->
+    <string name="home_categories_title">Categories</string>
+    <string name="home_view_all">View All</string>
+    <string name="home_section_error">Couldn\'t load this section</string>
+    <string name="common_retry">Retry</string>
+    <string name="home_product_coming_soon">Product details are coming soon</string>
+    <string name="home_category_coming_soon">Category products are coming soon</string>
+    <string name="home_banner_coming_soon">Offer details are coming soon</string>
+
+    <!-- Product Card -->
+    <string name="product_price_egp">EGP %1$s</string>
+    <string name="product_review_rating">Review (%1$s)</string>
+
+    <!-- Categories Tab -->
+    <string name="categories_shop_now">Shop Now</string>
+    <string name="categories_shop_all">Shop All</string>
+    <string name="categories_error_title">Couldn\'t load categories</string>
+    <string name="categories_subcategories_error_title">Couldn\'t load subcategories</string>
+    <string name="categories_empty_title">No categories available</string>
+    <string name="categories_empty_subtitle">Please check back later for new collections.</string>
+    <string name="categories_subcategories_empty_title">No subcategories found</string>
+    <string name="categories_subcategories_empty_subtitle">Explore all products available in this category.</string>
+    <string name="categories_search_empty_title">No matching subcategories</string>
+    <string name="categories_search_empty_subtitle">Try another keyword or clear your search.</string>
+    <string name="categories_products_coming_soon">Category products are coming soon</string>
+
+    <!-- Products List Screen -->
+    <string name="products_default_title">Products</string>
+    <string name="products_error_title">Couldn\'t load products</string>
+    <string name="products_empty_title">No products found</string>
+    <string name="products_empty_subtitle">There are no products available in this collection right now.</string>
+    <string name="products_search_empty_title">No matching products</string>
+    <string name="products_search_empty_subtitle">Try another keyword or clear your search.</string>
+    <string name="products_clear_search">Clear Search</string>
+    <string name="products_browse_all_in_category">Browse All in Category</string>
+    <string name="products_load_more_error">Couldn\'t load more products</string>
+
+    <!-- Product Details Screen -->
+    <string name="product_details_title">Product Details</string>
+    <string name="product_details_sold_count">%1$s Sold</string>
+    <string name="product_details_rating_summary">%1$s (%2$s)</string>
+    <string name="product_details_description">Description</string>
+    <string name="product_details_read_more">Read More</string>
+    <string name="product_details_read_less">Read Less</string>
+    <string name="product_details_total_price">Total price</string>
+    <string name="product_details_add_to_cart">Add to cart</string>
+    <string name="product_details_out_of_stock">Out of stock</string>
+    <string name="product_details_error_title">Couldn\'t load product details</string>
+    <string name="product_details_search_coming_soon">Search is coming soon</string>
+
+    <!-- Wishlist Tab -->
+    <string name="wishlist_add_to_cart">Add to Cart</string>
+    <string name="wishlist_out_of_stock">Out of stock</string>
+    <string name="wishlist_no_rating">No ratings yet</string>
+    <string name="wishlist_empty_title">Your wishlist is empty</string>
+    <string name="wishlist_empty_subtitle">Save your favorite products here to easily find and shop them later.</string>
+    <string name="wishlist_start_shopping">Start Shopping</string>
+    <string name="wishlist_search_empty_title">No matching wishlist items</string>
+    <string name="wishlist_search_empty_subtitle">Try another keyword or clear your search.</string>
+    <string name="wishlist_error_title">Couldn\'t load your wishlist</string>
+    <string name="wishlist_added_message">Added to wishlist</string>
+    <string name="wishlist_removed_message">Removed from wishlist</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="cd_route_logo">Route logo</string>
+    <string name="cd_open_cart">Open shopping cart</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_navigate_back">Navigate back</string>
+    <string name="cd_search">Search</string>
+    <string name="cd_decrease_quantity">Decrease quantity</string>
+    <string name="cd_increase_quantity">Increase quantity</string>
+    <string name="cd_product_image_slide">%1$s image %2$d of %3$d</string>
+    <string name="cd_home_banner">Promotional banner %1$d</string>
+    <string name="cd_add_to_favorites">Add to favorites</string>
+    <string name="cd_remove_from_favorites">Remove from favorites</string>
+    <string name="cd_add_to_cart">Add to cart</string>
+    <string name="cd_remove_from_cart">Remove from cart</string>
+    <string name="cd_category_banner">%1$s promotional banner</string>
+    <string name="cd_subcategory_item">%1$s subcategory</string>
+    <string name="cd_wishlist_product_image">%1$s image</string>
+    <string name="cd_wishlist_rating">Rating %1$s out of 5</string>
+</resources>

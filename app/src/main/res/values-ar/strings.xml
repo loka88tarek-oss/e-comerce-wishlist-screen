@@ -1,0 +1,103 @@
+<resources>
+    <string name="app_name">EcommerceC20</string>
+
+    <!-- Home Shell & Search -->
+    <string name="home_search_placeholder">عمّ تبحث؟</string>
+    <string name="home_search_active_query">البحث عن: %1$s</string>
+    <string name="home_cart_coming_soon">سلة التسوق قريباً</string>
+    <string name="home_search_submitted">جارٍ البحث عن \"%1$s\"</string>
+
+    <!-- Bottom Navigation Tabs -->
+    <string name="tab_home">الرئيسية</string>
+    <string name="tab_categories">الفئات</string>
+    <string name="tab_wishlist">المفضلة</string>
+    <string name="tab_profile">حسابي</string>
+
+    <!-- Tab Template Subtitles -->
+    <string name="tab_home_placeholder_subtitle">ستظهر العروض المميزة والفئات وأفضل المنتجات هنا.</string>
+    <string name="tab_categories_placeholder_subtitle">تصفح جميع الفئات والفئات الفرعية هنا.</string>
+    <string name="tab_wishlist_placeholder_subtitle">ستظهر منتجاتك المفضلة المحفوظة هنا.</string>
+    <string name="tab_profile_placeholder_subtitle">أدر حسابك وعناوينك وطلباتك هنا.</string>
+
+    <!-- Home Sections -->
+    <string name="home_categories_title">الفئات</string>
+    <string name="home_view_all">عرض الكل</string>
+    <string name="home_section_error">تعذّر تحميل هذا القسم</string>
+    <string name="common_retry">إعادة المحاولة</string>
+    <string name="home_product_coming_soon">تفاصيل المنتج قريباً</string>
+    <string name="home_category_coming_soon">منتجات الفئة قريباً</string>
+    <string name="home_banner_coming_soon">تفاصيل العرض قريباً</string>
+
+    <!-- Product Card -->
+    <string name="product_price_egp">%1$s ج.م</string>
+    <string name="product_review_rating">التقييم (%1$s)</string>
+
+    <!-- Categories Tab -->
+    <string name="categories_shop_now">تسوق الآن</string>
+    <string name="categories_shop_all">تسوق الكل</string>
+    <string name="categories_error_title">تعذّر تحميل الفئات</string>
+    <string name="categories_subcategories_error_title">تعذّر تحميل الفئات الفرعية</string>
+    <string name="categories_empty_title">لا توجد فئات متاحة</string>
+    <string name="categories_empty_subtitle">يرجى المحاولة لاحقاً للاطلاع على التشكيلات الجديدة.</string>
+    <string name="categories_subcategories_empty_title">لا توجد فئات فرعية</string>
+    <string name="categories_subcategories_empty_subtitle">تصفح جميع المنتجات المتاحة ضمن هذه الفئة.</string>
+    <string name="categories_search_empty_title">لا توجد فئات فرعية مطابقة</string>
+    <string name="categories_search_empty_subtitle">جرّب كلمة بحث أخرى أو امسح البحث.</string>
+    <string name="categories_products_coming_soon">منتجات الفئة قريباً</string>
+
+    <!-- Products List Screen -->
+    <string name="products_default_title">المنتجات</string>
+    <string name="products_error_title">تعذّر تحميل المنتجات</string>
+    <string name="products_empty_title">لا توجد منتجات</string>
+    <string name="products_empty_subtitle">لا توجد منتجات متاحة في هذه المجموعة حالياً.</string>
+    <string name="products_search_empty_title">لا توجد منتجات مطابقة</string>
+    <string name="products_search_empty_subtitle">جرّب كلمة بحث أخرى أو امسح البحث.</string>
+    <string name="products_clear_search">مسح البحث</string>
+    <string name="products_browse_all_in_category">تصفح كل منتجات الفئة</string>
+    <string name="products_load_more_error">تعذّر تحميل المزيد من المنتجات</string>
+
+    <!-- Product Details Screen -->
+    <string name="product_details_title">تفاصيل المنتج</string>
+    <string name="product_details_sold_count">تم بيع %1$s</string>
+    <string name="product_details_rating_summary">%1$s (%2$s)</string>
+    <string name="product_details_description">الوصف</string>
+    <string name="product_details_read_more">اقرأ المزيد</string>
+    <string name="product_details_read_less">عرض أقل</string>
+    <string name="product_details_total_price">السعر الإجمالي</string>
+    <string name="product_details_add_to_cart">أضف إلى السلة</string>
+    <string name="product_details_out_of_stock">غير متوفر حالياً</string>
+    <string name="product_details_error_title">تعذّر تحميل تفاصيل المنتج</string>
+    <string name="product_details_search_coming_soon">البحث قريباً</string>
+
+    <!-- Wishlist Tab -->
+    <string name="wishlist_add_to_cart">أضف إلى السلة</string>
+    <string name="wishlist_out_of_stock">غير متوفر حالياً</string>
+    <string name="wishlist_no_rating">لا توجد تقييمات بعد</string>
+    <string name="wishlist_empty_title">قائمة المفضلة فارغة</string>
+    <string name="wishlist_empty_subtitle">احفظ منتجاتك المفضلة هنا للعودة إليها وتسوقها بسهولة لاحقاً.</string>
+    <string name="wishlist_start_shopping">ابدأ التسوق</string>
+    <string name="wishlist_search_empty_title">لا توجد منتجات مطابقة في المفضلة</string>
+    <string name="wishlist_search_empty_subtitle">جرّب كلمة بحث أخرى أو امسح البحث.</string>
+    <string name="wishlist_error_title">تعذّر تحميل قائمة المفضلة</string>
+    <string name="wishlist_added_message">تمت الإضافة إلى المفضلة</string>
+    <string name="wishlist_removed_message">تمت الإزالة من المفضلة</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="cd_route_logo">شعار روت</string>
+    <string name="cd_open_cart">فتح سلة التسوق</string>
+    <string name="cd_clear_search">مسح البحث</string>
+    <string name="cd_navigate_back">العودة للخلف</string>
+    <string name="cd_search">بحث</string>
+    <string name="cd_decrease_quantity">إنقاص الكمية</string>
+    <string name="cd_increase_quantity">زيادة الكمية</string>
+    <string name="cd_product_image_slide">صورة %1$s رقم %2$d من %3$d</string>
+    <string name="cd_home_banner">بانر ترويجي %1$d</string>
+    <string name="cd_add_to_favorites">إضافة إلى المفضلة</string>
+    <string name="cd_remove_from_favorites">إزالة من المفضلة</string>
+    <string name="cd_add_to_cart">إضافة إلى السلة</string>
+    <string name="cd_remove_from_cart">إزالة من السلة</string>
+    <string name="cd_category_banner">بانر ترويجي لفئة %1$s</string>
+    <string name="cd_subcategory_item">الفئة الفرعية %1$s</string>
+    <string name="cd_wishlist_product_image">صورة %1$s</string>
+    <string name="cd_wishlist_rating">التقييم %1$s من 5</string>
+</resources>
